@@ -1,0 +1,2 @@
+# ekinet receipt downloader
+えきねっとの領収書を自動でダウンロードするツール
